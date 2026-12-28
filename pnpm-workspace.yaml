@@ -1,2 +1,12 @@
 packages:
   - "packages/*"
+
+allowBuilds:
+  '@parcel/watcher': false # unlikely to be needed: source build for platforms without a prebuilt binary
+permissions:
+  unused: prune # covers `allowBuilds` too
+  rules: {}
+
+trustPolicyExcludePrune: true
+
+minimumReleaseAgeExcludePrune: true
