@@ -11,8 +11,8 @@ permissions:
 trustPolicy: no-downgrade
 trustPolicyExcludePrune: true
 
-# pnpm's default, but strict once set here
-minimumReleaseAge: 1440
+# Deliberately stricter than pnpm's 1440 default (2 days vs 1)
+minimumReleaseAge: 2880
 # The cooling-off period buys nothing against our own packages.
 minimumReleaseAgeExclude:
   - '@marcalexiei/*'
